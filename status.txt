@@ -1,6 +1,7 @@
 JDISLAND-STATUS-1
 edition=3AC4DF9576DED494
-revision=1
-issued=1798644145
-revoked=0
-signature=du8G5cfUorpBYJTPeEwXVoBWQ8lc3f5rBOiU2LJnxpnUzFuGuMDbaz5r70bYKziwtp0lgehe9X9USA7edTZNDw
+revision=2
+issued=1798695936
+revoked=1
+PSv9frIVFHRxdDJou9JXLQ9fKhzdTkqYSl1mf_aozNY
+signature=xWu6shbNIIbKRyBbkhGncfZZbbxrX2rgiENVg3GyQNe2xqU0BJNYhFDue5Ui9sjWcP4tCRP5FFtq7HLFWxwUAg
